@@ -1,0 +1,257 @@
+.plan-builder {
+  background: #ffffff;
+  border: 1px solid #d7e8df;
+  border-radius: 22px;
+  box-shadow: 0 10px 30px rgba(14, 49, 43, 0.055);
+}
+.plan-builder h2 {
+  color: #0b514b;
+  font-size: clamp(24px, 2.3vw, 30px);
+}
+.plan-builder .plan-intro {
+  color: #405e56;
+  max-width: 720px;
+}
+.plan-builder .form-label {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #24463c;
+}
+.plan-builder #plan-builder-form > .col-12.col-sm-6.col-xl-3 {
+  display: flex;
+  flex-direction: column;
+}
+.plan-builder #plan-builder-form > .col-12.col-sm-6.col-xl-3 .form-label {
+  min-height: 3rem;
+  display: flex;
+  align-items: flex-end;
+}
+.plan-builder .form-select {
+  min-height: 46px;
+  font-size: 16px;
+}
+.plan-builder .plan-option {
+  border-color: #d9e8df;
+  border-radius: 17px;
+  box-shadow: 0 5px 14px rgba(14, 49, 43, 0.04);
+  margin-bottom: 14px;
+}
+.plan-option-summary {
+  font-size: 16px;
+  color: #31594d;
+  font-weight: 650;
+}
+.plan-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 12px 0;
+}
+.plan-step + .plan-step {
+  border-top: 1px solid #e3eee7;
+}
+.plan-step-index {
+  display: grid;
+  place-items: center;
+  flex: 0 0 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #e0eee8;
+  color: #0b514b;
+  font-weight: 800;
+}
+.plan-step-content {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.plan-step-meta,
+.plan-gap,
+.plan-disclaimer {
+  color: #52685f;
+  font-size: 16px;
+}
+.plan-gap {
+  background: #f3f7f4;
+  border-radius: 10px;
+  padding: 12px;
+}
+@media (max-width: 767.98px) {
+  .plan-builder {
+    border-radius: 16px;
+  }
+  .plan-builder #plan-builder-form > .col-12.col-sm-6.col-xl-3 .form-label {
+    min-height: auto;
+  }
+}
+
+.plan-route-help {
+  border: 1px solid #d9e8df;
+  border-radius: 14px;
+  background: #f7faf8;
+  padding: 16px;
+}
+.plan-route-heading {
+  color: #0b514b;
+  font-size: 18px;
+}
+.plan-route-intro,
+.plan-route-note {
+  color: #52685f;
+  font-size: 16px;
+}
+.plan-route-accordion {
+  --bs-accordion-bg: #ffffff;
+  --bs-accordion-border-color: #d9e8df;
+  --bs-accordion-active-bg: #e7f2ec;
+  --bs-accordion-active-color: #0b514b;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.25rem rgba(11, 81, 75, 0.22);
+}
+.plan-route-accordion .accordion-button {
+  font-size: 16px;
+  font-weight: 650;
+  color: #183e36;
+  line-height: 1.5;
+}
+.plan-route-accordion .accordion-body {
+  font-size: 16px;
+  line-height: 1.5;
+  color: #31594d;
+}
+.plan-route-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.plan-route-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+}
+@media (max-width: 575.98px) {
+  .plan-route-help {
+    padding: 12px;
+  }
+  .plan-route-link {
+    flex: 1 1 100%;
+  }
+}
+
+.plan-results-list {
+  display: grid;
+  gap: 14px;
+}
+.plan-results-list .plan-option {
+  margin-bottom: 0;
+}
+.plan-step + .plan-step {
+  border-top: 1px solid #e3eee7;
+}
+.plan-more {
+  min-height: 44px;
+}
+.plan-route-accordion h6 {
+  color: #0b514b;
+  font-size: 16px;
+}
+
+.plan-step {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 12px;
+}
+.plan-step-image {
+  width: 106px;
+  height: 106px;
+  object-fit: cover;
+  border-radius: 12px;
+  flex: 0 0 106px;
+  background: #e6f1eb;
+}
+.plan-step-index {
+  flex: 0 0 36px;
+}
+.plan-step-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #0b514b;
+  line-height: 1.35;
+}
+.plan-step-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.plan-step-actions .btn {
+  min-height: 36px;
+}
+.plan-step-actions .btn:focus-visible {
+  outline: 3px solid #f2a968;
+  outline-offset: 2px;
+}
+.plan-route-subtitle {
+  font-size: 16px;
+  color: #0b514b;
+  font-weight: 700;
+}
+@media (max-width: 575.98px) {
+  .plan-step {
+    gap: 9px;
+  }
+  .plan-step-image {
+    width: 76px;
+    height: 76px;
+    flex-basis: 76px;
+  }
+  .plan-step-index {
+    flex-basis: 30px;
+    height: 30px;
+  }
+  .plan-step-content {
+    flex-basis: calc(100% - 120px);
+  }
+}
+
+.plan-interests {
+  background: var(--bs-body-bg);
+}
+
+.plan-interests summary {
+  cursor: pointer;
+}
+
+.plan-clear-interests {
+  font-size: 16px;
+  font-weight: 750;
+  min-height: 32px;
+}
+
+.plan-interests summary:focus-visible {
+  outline: 3px solid var(--bs-primary);
+  outline-offset: 4px;
+}
+
+.plan-interest-hint,
+.plan-interest-description,
+.plan-end-message {
+  color: #465c59;
+}
+
+.plan-interests .form-check {
+  margin-bottom: 0;
+  min-height: 2rem;
+}
+
+.plan-step-actions .btn-outline-secondary {
+  --bs-btn-color: #0b514b;
+  --bs-btn-border-color: #0b514b;
+
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #0b514b;
+  --bs-btn-hover-border-color: #0b514b;
+
+  --bs-btn-disabled-color: #31594d;
+  --bs-btn-disabled-border-color: #31594d;
+  --bs-btn-disabled-opacity: 1;
+}

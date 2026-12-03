@@ -1,0 +1,12 @@
+schema: "classroom50/repo-config/v1"
+classroom: "id-m4c"
+assignment: "proyecto"
+owner:
+  username: "santibazet"
+  id: 163946085
+  accepted_at: "2026-09-09T14:24:32Z"
+source:
+  owner: "IngSoft-FIS-2026-2"
+  owner_id: 313571363
+  repo: "Proyecto2026S2"
+  branch: "main"

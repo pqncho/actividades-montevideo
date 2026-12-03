@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Ilustración de muestra para actividades">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f5c5aa"/><stop offset="1" stop-color="#ca7862"/></linearGradient>
+  <pattern id="dots" width="43" height="43" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#fff" opacity=".23"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#bg)"/>
+<rect width="960" height="640" fill="url(#dots)"/>
+<circle cx="75" cy="86" r="170" fill="#fff2c0" opacity=".22"/>
+<path d="M0 580C245 515 410 605 630 559S845 567 960 527" fill="none" stroke="#ffffff" stroke-width="25" stroke-linecap="round" opacity=".2"/>
+
+<path d="M0 486Q300 425 530 482T960 469v171H0Z" fill="#ab6056"/>
+<rect x="102" y="437" width="750" height="42" rx="17" fill="#783f3d"/>
+<rect x="170" y="478" width="34" height="162" fill="#713f3d"/><rect x="766" y="478" width="34" height="162" fill="#713f3d"/>
+<ellipse cx="470" cy="426" rx="250" ry="80" fill="#f4e9d4"/>
+<ellipse cx="470" cy="426" rx="204" ry="58" fill="#bdbea2"/>
+<ellipse cx="470" cy="427" rx="177" ry="43" fill="#f9f5e9"/>
+<path d="M349 410Q399 354 451 406T573 396" stroke="#e1a36f" stroke-width="31" fill="none" stroke-linecap="round"/>
+<path d="M384 406c12-31 37-28 56-11M495 400c18-22 33-25 51-19" stroke="#e7d295" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M420 362Q442 315 463 335" stroke="#437663" stroke-width="14" fill="none" stroke-linecap="round"/>
+<path d="M577 402c10-19 22-24 36-22M346 426c-20-10-30-18-40-40" stroke="#56866c" stroke-width="15" fill="none" stroke-linecap="round"/>
+<path d="M697 278h70v92c0 23-15 37-35 37s-35-14-35-37Z" fill="#faf2e4"/>
+<path d="M766 298h23q38 5 0 47h-23" fill="none" stroke="#faf2e4" stroke-width="16"/>
+<path d="M713 245c-18-23 15-31 0-55m31 58c-18-23 15-31 0-55" fill="none" stroke="#fff2d5" stroke-width="8" stroke-linecap="round"/>
+
+<path d="M55 600h150" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".38"/>
+</svg>

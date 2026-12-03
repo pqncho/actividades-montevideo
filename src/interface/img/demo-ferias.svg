@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Ilustración de muestra para actividades">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#f5d9a0"/><stop offset="1" stop-color="#b57657"/></linearGradient>
+  <pattern id="dots" width="43" height="43" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#fff" opacity=".23"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#bg)"/>
+<rect width="960" height="640" fill="url(#dots)"/>
+<circle cx="75" cy="86" r="170" fill="#fff1c3" opacity=".22"/>
+<path d="M0 580C245 515 410 605 630 559S845 567 960 527" fill="none" stroke="#ffffff" stroke-width="25" stroke-linecap="round" opacity=".2"/>
+
+<path d="M0 485Q400 453 960 481v159H0Z" fill="#d5b789"/>
+<rect x="122" y="288" width="720" height="250" rx="10" fill="#f4e4c7"/>
+<rect x="90" y="254" width="780" height="91" rx="6" fill="#efae81"/>
+<path d="M90 254h130v90H90zm259 0h130v90H349zm260 0h130v90H609z" fill="#b96759"/>
+<path d="M90 344q65 64 130 0 65 64 130 0 65 64 130 0 65 64 130 0 65 64 130 0 65 64 130 0" fill="none" stroke="#f6dfc1" stroke-width="8"/>
+<rect x="150" y="390" width="280" height="106" rx="12" fill="#966d52"/>
+<rect x="518" y="390" width="268" height="106" rx="12" fill="#966d52"/>
+<ellipse cx="230" cy="409" rx="32" ry="26" fill="#dc9359"/><ellipse cx="294" cy="415" rx="29" ry="30" fill="#d4b656"/><ellipse cx="358" cy="405" rx="32" ry="29" fill="#df7f65"/>
+<ellipse cx="574" cy="411" rx="30" ry="25" fill="#83a46e"/><ellipse cx="644" cy="406" rx="32" ry="31" fill="#c98d54"/><ellipse cx="722" cy="414" rx="31" ry="26" fill="#ddbb5c"/>
+<path d="M190 508h562" stroke="#6d5949" stroke-width="14" stroke-linecap="round"/>
+
+<path d="M55 600h150" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".38"/>
+</svg>

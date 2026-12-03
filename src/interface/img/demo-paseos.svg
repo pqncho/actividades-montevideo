@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Ilustración de muestra para actividades">
+<defs>
+  <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#79bac0"/><stop offset="1" stop-color="#236f84"/></linearGradient>
+  <pattern id="dots" width="43" height="43" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="2" fill="#fff" opacity=".23"/></pattern>
+</defs>
+<rect width="960" height="640" fill="url(#bg)"/>
+<rect width="960" height="640" fill="url(#dots)"/>
+<circle cx="75" cy="86" r="170" fill="#fce2a8" opacity=".22"/>
+<path d="M0 580C245 515 410 605 630 559S845 567 960 527" fill="none" stroke="#ffffff" stroke-width="25" stroke-linecap="round" opacity=".2"/>
+
+<circle cx="720" cy="177" r="89" fill="#ffce89"/>
+<path d="M0 375C170 333 270 373 431 353S753 327 960 367v273H0Z" fill="#2b8ba1"/>
+<path d="M0 425C210 383 336 437 514 407S777 392 960 431" fill="none" stroke="#9ad6d3" stroke-width="12" opacity=".65"/>
+<path d="M0 470Q263 442 510 481T960 468v172H0Z" fill="#f2dbb6"/>
+<path d="M0 526Q285 491 560 529T960 504v136H0Z" fill="#e5bc8c"/>
+<path d="M126 344V236h46v108m14-78v-78h39v156m28 0V229h65v115m15 0V254h26v90m30 0V204h59v140m19 0V249h35v95" fill="#e7e8d2"/>
+<path d="M0 362h960" stroke="#f8e8cd" stroke-width="10"/>
+<path d="M215 497c-9-72 27-129 45-156m-30 88-64-27m65-10 62-46m-56 63 65 15" fill="none" stroke="#315b49" stroke-width="13" stroke-linecap="round"/>
+<path d="M252 329c-72-6-78-69-91-74 94-12 100 45 91 74ZM259 324c10-68 85-73 102-73-19 82-68 95-102 73Z" fill="#4e9a73"/>
+
+<path d="M55 600h150" stroke="#fff" stroke-width="9" stroke-linecap="round" opacity=".38"/>
+</svg>
